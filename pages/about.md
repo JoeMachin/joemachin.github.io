@@ -3,9 +3,9 @@ title: About
 summary: Product designer, father and runner based in Nottingham.
 ---
 
-I’m a father and a Product Designer. Both roles require a great deal of learning and listening.
+I’m a father and a Product Designer. Both roles require a great deal of learning and listening..
 
-I live in Nottingham, England with my wife, daughter and whippet, Norma Jean. In my spare time I’ll likely be out running.
+I live in Nottingham, England with my wife, daughter and whippet, Norma. In my spare time I’ll likely be out running, walking with my family in the Peak District or watching Manchester United. 
 
 In my work I get a kick out of understanding a problem well enough to know whether a thing should exist or not. I work best in small, cross-functional teams where individual contribution matters, and with organisations where design shapes what gets built, not just how it looks.
 
